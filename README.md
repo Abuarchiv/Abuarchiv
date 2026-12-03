@@ -1,4 +1,4 @@
-# Hi, I build ManaWG
+# Hi, I build 
 
 [**ManaWG**](https://github.com/Abuarchiv/manawg) is a free, open-source app for shared flats: expenses, cleaning rota, shopping list, calendar and chat, in one app you can self-host with Docker.
 
